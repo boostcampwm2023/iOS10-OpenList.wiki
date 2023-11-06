@@ -1,5 +1,5 @@
 ## 규칙
-- [팀 룰](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/그라운드-룰)
+- [그라운드 룰](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/그라운드-룰)
 - [브랜치 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/브랜치-전략)
 - [커밋 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/커밋-전략)
 - [이슈, PR 템플릿](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/이슈-및-PR-템플릿)
