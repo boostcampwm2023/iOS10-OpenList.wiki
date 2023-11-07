@@ -5,5 +5,8 @@
 - [이슈, PR 템플릿](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/이슈-및-PR-템플릿)
 
 ## 기록
-### 목표
+### 주차별 목표
 - [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/1주차-목표)
+
+### 데일리 스크럼
+- [DAY 2](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day2-데일리-스크럼)
