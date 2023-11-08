@@ -15,3 +15,5 @@
 ### 데일리 스크럼
 - [DAY 2](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day2-데일리-스크럼)
 - [DAY 3](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day3-데일리-스크럼)
+
+### 오리 회의
