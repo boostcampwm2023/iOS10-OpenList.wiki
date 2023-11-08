@@ -9,13 +9,16 @@
  - [유저 스토리](https://msmspark.notion.site/06ef6f2186994a34af3916ed4154496a?v=bd29e6e95d714a07bda3235b709939b4&pvs=4)
 
 ## 🐥 기록
-### 주차별 목표
+### 오리 주차별 목표
 - [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/1주차-목표)
 
-### 데일리 스크럼
+### 오리 데일리 스크럼
 - [DAY 2](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day2-데일리-스크럼)
 - [DAY 3](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day3-데일리-스크럼)
 
 ### 오리 회의
 - [👥 11월 07일 오프라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-23-11-07-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
 - [👥 11월 08일 온라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/👥-11월-08일-온라인-회의)
+
+### 오리 데일리 회고
+- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/오리-1주차-데일리-회고)
