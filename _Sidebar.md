@@ -10,7 +10,7 @@
 
 ## 🐥 기록
 <details open>
-<summary><b>오리 주차별 목표<b/></summary>
+<summary>오리 주차별 목표</summary>
 <div markdown="1">
 
 - [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/1주차-목표)
