@@ -1,4 +1,4 @@
-# 💢 규칙
+## 💢 규칙
 - [그라운드 룰](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/그라운드-룰)
 - [브랜치 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/브랜치-전략)
 - [커밋 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/커밋-전략)
