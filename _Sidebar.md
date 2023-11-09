@@ -10,7 +10,7 @@
 
 ## 🐥 기록
 <details open>
-<summary><h4>오리 주차별 목표<h4/></summary>
+<summary><h3>오리 주차별 목표<h3/></summary>
 <div markdown="1">
 
 - [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/1주차-목표)
@@ -19,7 +19,7 @@
 </details>
 
 <details open>
-<summary><h4>오리 데일리 스크럼<h4/></summary>
+<summary><h3>오리 데일리 스크럼<h3/></summary>
 <div markdown="2">
 
 - [DAY 2](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day2-데일리-스크럼)
@@ -30,7 +30,7 @@
 </details>
 
 <details open>
-<summary><h4>오리 회의<h4/></summary>
+<summary><h3>오리 회의<h3/></summary>
 <div markdown="3">
 
 - [👥 11월 07일 오프라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-23-11-07-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
@@ -41,7 +41,7 @@
 </details>
 
 <details open>
-<summary><h4>오리 데일리 회고<h4/></summary>
+<summary><h3>오리 데일리 회고<h3/></summary>
 <div markdown="4">
 
 - [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/오리-1주차-데일리-회고)
@@ -51,7 +51,7 @@
 
 ## 🍎 iOS
 <details>
-<summary><h4>아키텍처 의사 결정 기록<h4/></summary>
+<summary><h3>아키텍처 의사 결정 기록<h3/></summary>
 <div markdown="5">
 
 - [[ADR] 아키텍처 의사 결정 기록: iOS 애플리케이션 아키텍처 채택하기](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:-iOS-애플리케이션-아키텍처-채택하기)
