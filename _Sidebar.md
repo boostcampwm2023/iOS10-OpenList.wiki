@@ -23,8 +23,8 @@
 <div markdown="2">
 
 - [DAY 2](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day2)
-- [DAY 3](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day3-데일리-스크럼)
-- [DAY 4](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/Day4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [DAY 3](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day3)
+- [DAY 4](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day4)
 
 </div>
 </details>
