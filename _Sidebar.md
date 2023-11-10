@@ -33,7 +33,7 @@
 <summary><h3>오리 회의<h3/></summary>
 <div markdown="3">
 
-- [👥 11월 07일 오프라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-23-11-07-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
+- [👥 11월 07일 오프라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/👥-11월-07일-오프라인-회의)
 - [👥 11월 08일 온라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/👥-11월-08일-온라인-회의)
 - [👥 11월 09일 온라인 회의 ‐ 동기화 로직](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-11%EC%9B%94-09%EC%9D%BC-%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98-%E2%80%90-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%A1%9C%EC%A7%81)
 
