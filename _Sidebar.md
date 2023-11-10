@@ -1,4 +1,4 @@
-## 오리들의 개발 여정
+## 오리들의 애자일한 개발 여정
 ## 📜 기획
  - [에픽](https://msmspark.notion.site/b7f4338e6f874b9cb336a744b4352cd0?pvs=4)
  - [유저 스토리](https://msmspark.notion.site/06ef6f2186994a34af3916ed4154496a?v=bd29e6e95d714a07bda3235b709939b4&pvs=4)
@@ -12,7 +12,7 @@
 
 <details close>
 
-<summary><h2>🐥 1주차 기록</h2></summary>
+<summary><h2>🐥 1주차 데일리 스크럼, 회의록, 회고</h2></summary>
 
 - [  🎯 1주차 목표](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B주차별-목표%5D-1주차)
 
