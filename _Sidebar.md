@@ -49,12 +49,21 @@
 </div>
 </details>
 
+<details open>
+<summary><h3>오리 개인 회고<h3/></summary>
+<div markdown="5">
+
+- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8)
+
+</div>
+</details>
+
 ### [오리 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/데일리-회고)
 
 ## 🍎 iOS
 <details>
 <summary><h3>아키텍처 의사 결정 기록<h3/></summary>
-<div markdown="5">
+<div markdown="6">
 
 - [[ADR] 아키텍처 의사 결정 기록: iOS 애플리케이션 아키텍처 채택하기](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:-iOS-애플리케이션-아키텍처-채택하기)
 - [[ADR] 아키텍처 의사 결정 기록: SwiftLint 채택](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:--SwiftLint-채택)
