@@ -10,7 +10,7 @@
 - [커밋 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/커밋-전략)
 - [이슈, PR 템플릿](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/이슈-및-PR-템플릿)
 
-<details close>
+<details open>
 
 <summary><h2>🐥 1주차 회의록, 회고</h2></summary>
 
@@ -28,7 +28,7 @@
 - [👥 11월 08일 온라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/👥-11월-08일-온라인-회의)
 - [👥 11월 09일 온라인 회의 ‐ 동기화 로직](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-11%EC%9B%94-09%EC%9D%BC-%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98-%E2%80%90-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%A1%9C%EC%A7%81)
 
-### 🤔 회고
+### 회고
 - [1주차 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/데일리-회고)
 - [1주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-1%EC%A3%BC%EC%B0%A8)
 - [1주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
