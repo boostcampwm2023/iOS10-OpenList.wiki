@@ -13,7 +13,7 @@
 <summary><h3>오리 주차별 목표</h3></summary>
 <div markdown="1">
 
-- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/1주차-목표)
+- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B주차별-목표%5D-1주차)
 
 </div>
 </details>
