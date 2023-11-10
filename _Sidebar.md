@@ -7,6 +7,7 @@
 ## 📜 기획
  - [에픽](https://msmspark.notion.site/b7f4338e6f874b9cb336a744b4352cd0?pvs=4)
  - [유저 스토리](https://msmspark.notion.site/06ef6f2186994a34af3916ed4154496a?v=bd29e6e95d714a07bda3235b709939b4&pvs=4)
+ - [디자인](https://xd.adobe.com/view/f06a11c9-59d5-47d5-9ec7-87a0b18b90dd-a539/)
 
 ## 🐥 기록
 <details open>
