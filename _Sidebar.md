@@ -32,11 +32,8 @@
 - [1주차 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/데일리-회고)
 - [1주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-1%EC%A3%BC%EC%B0%A8)
 - [1주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
-
 </details>
-
 <details close>
-
 <summary><h2>🐥 2주차 기록</h2></summary>
 
 - [🎯 2주차 목표]()
