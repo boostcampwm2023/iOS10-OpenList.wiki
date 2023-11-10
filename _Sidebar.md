@@ -54,7 +54,7 @@
 <summary><h3>오리 개인 회고<h3/></summary>
 <div markdown="5">
 
-- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8)
+- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-1%EC%A3%BC%EC%B0%A8)
 
 </div>
 </details>
