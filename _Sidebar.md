@@ -1,71 +1,80 @@
+## 오리들의 개발 여정
+## 📜 기획
+ - [에픽](https://msmspark.notion.site/b7f4338e6f874b9cb336a744b4352cd0?pvs=4)
+ - [유저 스토리](https://msmspark.notion.site/06ef6f2186994a34af3916ed4154496a?v=bd29e6e95d714a07bda3235b709939b4&pvs=4)
+ - [디자인](https://xd.adobe.com/view/f06a11c9-59d5-47d5-9ec7-87a0b18b90dd-a539/)
+
 ## 💢 규칙
 - [그라운드 룰](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/그라운드-룰)
 - [브랜치 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/브랜치-전략)
 - [커밋 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/커밋-전략)
 - [이슈, PR 템플릿](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/이슈-및-PR-템플릿)
 
-## 📜 기획
- - [에픽](https://msmspark.notion.site/b7f4338e6f874b9cb336a744b4352cd0?pvs=4)
- - [유저 스토리](https://msmspark.notion.site/06ef6f2186994a34af3916ed4154496a?v=bd29e6e95d714a07bda3235b709939b4&pvs=4)
- - [디자인](https://xd.adobe.com/view/f06a11c9-59d5-47d5-9ec7-87a0b18b90dd-a539/)
-
-## 🐥 기록
 <details open>
-<summary><h3>오리 주차별 목표</h3></summary>
-<div markdown="1">
 
-- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B주차별-목표%5D-1주차)
+<summary><h2>🐥 1주차 기록</h2></summary>
 
-</div>
+- [  🎯 1주차 목표](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B주차별-목표%5D-1주차)
+
+
+<details close>
+<summary><h3>데일리 스크럼<h3/></summary>
+
+- [11월 7일 (화)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day2)
+- [11월 8일 (수)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day3)
+- [11월 9일 (목)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day4)
+
 </details>
 
-<details open>
-<summary><h3>오리 데일리 스크럼<h3/></summary>
-<div markdown="2">
-
-- [DAY 2](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day2)
-- [DAY 3](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day3)
-- [DAY 4](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day4)
-
-</div>
-</details>
-
-<details open>
-<summary><h3>오리 회의<h3/></summary>
-<div markdown="3">
+<details close>
+<summary><h3>회의록<h3/></summary>
 
 - [👥 11월 07일 오프라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/👥-11월-07일-오프라인-회의)
 - [👥 11월 08일 온라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/👥-11월-08일-온라인-회의)
 - [👥 11월 09일 온라인 회의 ‐ 동기화 로직](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-11%EC%9B%94-09%EC%9D%BC-%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98-%E2%80%90-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%A1%9C%EC%A7%81)
 
-</div>
+</details>
+
+<details close>
+<summary><h3>🤔 회고<h3/></summary>
+
+- [1주차 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/데일리-회고)
+- [1주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-1%EC%A3%BC%EC%B0%A8)
+- [1주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
+</details>
+
 </details>
 
 <details open>
-<summary><h3>오리 팀 회고<h3/></summary>
-<div markdown="4">
 
-- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
+<summary><h2>🐥 2주차 기록</h2></summary>
 
-</div>
+- [  🎯 2주차 목표]()
+
+<details close>
+<summary><h3>데일리 스크럼<h3/></summary>
+
 </details>
 
-<details open>
-<summary><h3>오리 개인 회고<h3/></summary>
-<div markdown="5">
+<details close>
+<summary><h3>회의록<h3/></summary>
 
-- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-1%EC%A3%BC%EC%B0%A8)
-
-</div>
 </details>
 
-### [오리 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/데일리-회고)
+<details close>
+<summary><h3>🤔 회고<h3/></summary>
+
+- [2주차 데일리 회고]()
+- [2주차 개인회고]()
+- [2주차 팀회고]()
+</details>
+
+</details>
+
 
 ## 🍎 iOS
 <details>
 <summary><h3>아키텍처 의사 결정 기록<h3/></summary>
-<div markdown="6">
-
 - [[ADR] 아키텍처 의사 결정 기록: iOS 애플리케이션 아키텍처 채택하기](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:-iOS-애플리케이션-아키텍처-채택하기)
 - [[ADR] 아키텍처 의사 결정 기록: SwiftLint 채택](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:--SwiftLint-채택)
 - [[ADR] 아키텍처 의사 결정 기록: UI 영역에서 Combine 사용 결정](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:-UI-영역에서-Combine-사용-결정)
@@ -75,5 +84,4 @@
 - [[ADR] 아키텍처 의사 결정 기록: Custom Network Foundation 라이브러리 구현 및 모듈화 결정](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:-Custom-Network-Foundation-라이브러리-구현-및-모듈화-결정)
 - [[ADR] 아키텍처 의사 결정 기록: 이미지캐셔 라이브러리 구현 및 모듈화 결정](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5BADR%5D-아키텍처-의사-결정-기록:-이미지캐셔-라이브러리-구현-및-모듈화-결정)
 
-</div>
 </details>
