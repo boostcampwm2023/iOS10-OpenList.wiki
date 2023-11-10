@@ -10,7 +10,7 @@
 - [커밋 전략](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/커밋-전략)
 - [이슈, PR 템플릿](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/이슈-및-PR-템플릿)
 
-<details open>
+<details close>
 
 <summary><h2>🐥 1주차 회의록, 회고</h2></summary>
 
@@ -34,7 +34,7 @@
 - [1주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
 </details>
 
-<details open>
+<details close>
 <summary><h2>🐥 2주차 회의록, 회고</h2></summary>
 
 - [🎯 2주차 목표]()
