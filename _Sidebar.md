@@ -12,7 +12,7 @@
 
 <details close>
 
-<summary><h2>🐥 1주차 데일리 스크럼, 회의록, 회고</h2></summary>
+<summary><h2>🐥 1주차 회의록, 회고</h2></summary>
 
 - [  🎯 1주차 목표](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B주차별-목표%5D-1주차)
 
