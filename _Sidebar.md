@@ -41,13 +41,15 @@
 </details>
 
 <details open>
-<summary><h3>오리 데일리 회고<h3/></summary>
+<summary><h3>오리 팀 회고<h3/></summary>
 <div markdown="4">
 
-- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/오리-1주차-데일리-회고)
+- [1주차](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
 
 </div>
 </details>
+
+### [오리 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/데일리-회고)
 
 ## 🍎 iOS
 <details>
