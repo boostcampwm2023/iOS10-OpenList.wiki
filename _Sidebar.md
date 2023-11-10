@@ -34,8 +34,8 @@
 - [1주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B팀회고%5D-1주차)
 </details>
 
-<details close>
-<summary><h2>🐥 2주차 기록</h2></summary>
+<details open>
+<summary><h2>🐥 2주차 회의록, 회고</h2></summary>
 
 - [🎯 2주차 목표]()
 
