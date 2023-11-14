@@ -45,7 +45,7 @@
 ### 회의록
 - [👥 11월 14일 오프라인 회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%F0%9F%91%A5-11%EC%9B%94-14%EC%9D%BC-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8-%ED%9A%8C%EC%9D%98)
 ### 회고
-- [2주차 데일리 회고]()
+- [2주차 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 - [2주차 개인회고]()
 - [2주차 팀회고]()
 
