@@ -40,7 +40,8 @@
 - [🎯 2주차 목표]()
 
 ### 데일리 스크럼
-- [11월 13일(월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [11월 13일 (월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [11월 14일 (화)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day10)
 ### 회의록
 
 ### 회고
