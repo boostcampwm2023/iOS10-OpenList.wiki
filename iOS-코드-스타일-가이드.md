@@ -2,7 +2,7 @@
 ## 네이밍
 ### 클래스와 구조체
 - 클래스와 구조체의 이름은 UpperCamelCase를 사용합니다.
-- 클래스 이름에는 접두사Prefix를 붙이지 않습니다.
+- 클래스 이름에는 접두사(Prefix)를 붙이지 않습니다.
 
 ### 함수
 - 무엇을 만드는 팩토리 메서드의 접두사는 `make`를 사용합니다.
@@ -36,6 +36,7 @@
 - (Tap(눌렀다 뗌)*은 UIControlEvents의 .touchUpInside에 대응하고, *Press(누름)*는 .touchDown에 대응합니다.
 - will은 특정 행위가 일어나기 직전이고, did는 특정 행위가 일어난 직후입니다.
 - should~는 일반적으로 Bool을 반환하는 함수에 사용됩니다.
+- `myCollectionViewDidTap`과 같이 `didTap`을 뒤에 작성합니다.
 
 ### 약어
 - 약어는 소문자로 표기합니다.
