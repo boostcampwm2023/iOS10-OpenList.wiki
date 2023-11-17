@@ -119,6 +119,7 @@
   ```
 - `guard let` 구문이 길 경우에는 줄바꿈하고 한 칸 들여씁니다. `else`는 `guard`와 같은 들여쓰기를 적용합니다.
   ```swift
+  // 출처 : https://github.com/StyleShare/swift-style-guide
   guard let user = self.veryLongFunctionNameWhichReturnsOptionalUser(),
         let name = user.veryLongFunctionNameWhichReturnsOptionalName(),
         user.gender == .female
