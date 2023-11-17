@@ -25,7 +25,7 @@
   ```
 
 ### 익스텐션
-- private 메서드는 extension에 작성합니다.
+- `private` 메서드는 `extension`에 작성합니다.
 - bind 메서드 extension, ui 관련 메서드 extension, delegate extension 처럼 extension을 사용하여 구분합니다.
 - 프로토콜은 익스텐션에서 채택하고 준수합니다.
 - 확장 파일은 Publisher+Operator 형식을 따릅니다.
@@ -33,9 +33,9 @@
 ### 네이밍
 - list, array 같은 네이밍은 지양, 복수형 사용 지향합니다.
 - 액션 함수의 네이밍은 '주어 + 동사 + 목적어' 형태를 사용합니다.
-- (Tap(눌렀다 뗌)*은 UIControlEvents의 .touchUpInside에 대응하고, *Press(누름)*는 .touchDown에 대응합니다.
-- will은 특정 행위가 일어나기 직전이고, did는 특정 행위가 일어난 직후입니다.
-- should~는 일반적으로 Bool을 반환하는 함수에 사용됩니다.
+- (Tap(눌렀다 뗌)*은 `UIControlEvents`의 `.touchUpInside`에 대응하고, *Press(누름)*는 `.touchDown`에 대응합니다.
+- `will`은 특정 행위가 일어나기 직전이고, `did`는 특정 행위가 일어난 직후입니다.
+- `should`는 일반적으로 `Bool`을 반환하는 함수에 사용됩니다.
 - `myCollectionViewDidTap`과 같이 `didTap`을 뒤에 작성합니다.
 
 ### 약어
