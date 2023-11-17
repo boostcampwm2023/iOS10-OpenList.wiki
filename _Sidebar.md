@@ -52,7 +52,7 @@
 
 ### 회고
 - [2주차 데일리 회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- [2주차 개인회고]()
+- [2주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-2%EC%A3%BC%EC%B0%A8)
 - [2주차 팀회고]()
 
 </details>
