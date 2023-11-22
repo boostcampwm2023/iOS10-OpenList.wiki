@@ -60,6 +60,8 @@
 <summary><h2>🐥 3주차 회의록, 회고</h2></summary>
 
 ### 데일리 스크럼
+- [11월 21일 (월)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-Day17)
+- [11월 22일 (화)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-18%EC%9D%BC%EC%B0%A8)
 
 </details>
 
