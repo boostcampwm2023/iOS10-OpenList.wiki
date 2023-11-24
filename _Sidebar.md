@@ -66,7 +66,7 @@
 - [11월 24일 (목)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day19)
 
 ### 회고
-- [3주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-3%EC%A3%BC%EC%B0%A8)
+- [3주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-3%EC%A3%BC%EC%B0%A8)
 - [3주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8)
 </details>
 
