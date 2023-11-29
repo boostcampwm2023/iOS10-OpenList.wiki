@@ -75,6 +75,7 @@
 
 ### 데일리 스크럼
 - [11월 28일 (화)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day24)
+- [11월 29일 (수)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day25)
 
 ### 회고
 ### 회의록
