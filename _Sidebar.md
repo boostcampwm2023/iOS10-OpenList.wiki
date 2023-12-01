@@ -80,6 +80,7 @@
 
 ### 회고
 - [4주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8)
+- [4주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-4%EC%A3%BC%EC%B0%A8)
 
 ### 회의록
 - [👥 11월 27일 (월) 4주차 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
