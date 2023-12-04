@@ -60,7 +60,7 @@
 <summary><h2>🐥 3주차 회의록, 회고</h2></summary>
 
 ### 데일리 스크럼
-- [11월 21일 (월)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day16)
+- [11월 21일 (월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day16)
 - [11월 22일 (화)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day17)
 - [11월 23일 (수)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day18)
 - [11월 24일 (목)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day19)
