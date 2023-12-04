@@ -74,7 +74,7 @@
 <summary><h2>🐥 4주차 회의록, 회고</h2></summary>
 
 ### 데일리 스크럼
-- [11월 29일 (월) 스프린트 계획회의의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [11월 27일 (월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [11월 28일 (화)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day24)
 - [11월 29일 (수)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day25)
 - [11월 30일 (목)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day26)
@@ -83,8 +83,17 @@
 - [4주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8)
 - [4주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-4%EC%A3%BC%EC%B0%A8)
 
-### 회의록
-- [👥 11월 27일 (월) 4주차 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+</details>
+
+<details close>
+<summary><h2>🐥 5주차 회의록, 회고</h2></summary>
+
+### 데일리 스크럼
+- [12월 4일 (월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+
+### 회고
+- [5주차 팀회고]()
+- [5주차 개인회고]()
 
 </details>
 
