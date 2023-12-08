@@ -95,7 +95,7 @@
 - [12월 7일 (목)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-Day33)
 
 ### 회고
-- [5주차 팀회고]()
+- [5주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8)
 - [5주차 개인회고]()
 
 </details>
