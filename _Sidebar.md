@@ -96,7 +96,7 @@
 
 ### 회고
 - [5주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8)
-- [5주차 개인회고]()
+- [5주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-5%EC%A3%BC%EC%B0%A8)
 
 </details>
 
