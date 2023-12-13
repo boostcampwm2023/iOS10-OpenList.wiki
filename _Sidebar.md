@@ -104,7 +104,7 @@
 <summary><h2>🐥 6주차 회의록, 회고</h2></summary>
 
 ### 데일리 스크럼
-- [12월 4일 (월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [12월 11일 (월) 스프린트 계획회의](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 
 ### 회고
