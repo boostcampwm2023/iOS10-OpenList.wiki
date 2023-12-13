@@ -6,18 +6,18 @@
 기본 원리는 사용자의 작업을 변환하여, 다른 사용자의 작업과 충돌하지 않도록 조정합니다.
 
 <p align="center">
-  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/af88520e-fc92-47f2-be3e-dec6dfbfa6b5">
+  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/0eb04d06-9a46-4e63-85e7-76ed2c900e78">
 </p>
 <p align="center">위의 그림과 같이 동시에 편집을 하게 될 때</p>
 
 <p align="center">
-  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/54b1bf49-a407-44b4-b3bc-6a0cc87630e7">
+  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/b30dc3bc-6a59-409d-9cfa-db5105d1401b">
 </p>
 <p align="center">서버에 편집 요청을 보냅니다.</p>
 
 <p align="center">
-  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/930424af-33ea-4ffd-b983-49bdf5adf347">
-  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/b3098c67-e079-473d-a5be-0a8353ac8e85">
+  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/ead00a1d-8b16-470f-9b4d-535386774085">
+  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/1da8fc13-0f00-4930-8256-d989e7087fe8">
 </p>
 <p align="center" weight="bold">
   서버는 요청에 대해 통합하는 역할을 하게 되는데, 이때 바뀐 인덱스의 위치를 고려합니다.
@@ -40,11 +40,11 @@ OT방식은 빠른 응답성으로 공동 편집에 사용되었지만,
 
 기본 원리는 데이터 타입 자체가 충돌을 자동으로 해결하도록 설계되어 있습니다.
 <p align="center">
-  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/9e8713a2-b145-479b-ba5e-b083cfe25402">
+  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/01e15485-0cc9-492b-807e-777b33a372f0">
 </p>
 
 <p align="center">
-  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/4bfa1dc1-bf5b-4949-9c4f-f28ff70e650c">
+  <img width="600" src="https://github.com/boostcampwm2023/iOS10-OpenList/assets/53855302/3459935c-149d-458e-b9d4-0e6e70b7bec6">
 </p>
 
 중앙 서버 없이도 피어 투 피어(P2P) 방식으로 작동할 수 있다는 장점이 있습니다.
