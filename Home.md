@@ -2,7 +2,7 @@
 > 친구와 함께, AI와 함께 체크리스트 작성을! **오리**
 > 
 > 
-> **개발기간: 2023.10 ~**
+> 개발기간: 2023.10 ~
 > 
 
 ## 팀원 소개 👨‍👨‍👧‍👧
@@ -12,11 +12,11 @@
 |[김성훈](https://github.com/SeongHunTed)|[김영균](https://github.com/klmyoungyun)|[위성철](https://github.com/wi-seong-cheol)|[박민성](https://github.com/pminsung12)|[양동석](https://github.com/YangDongsuk)|
 |iOS|iOS|iOS|WEB|WEB|
 
-<br>
+<!-- <br> -->
 
-## 릴리즈 히스토리 🚀
+<!-- ## 릴리즈 히스토리 🚀 -->
 
-- [v0.1.0 (2021.11.11)]()
+<!-- [v0.1.0 (2021.11.11)]() -->
 
 <br>
 
