@@ -71,7 +71,7 @@
 |6|[Logger 설정 - winston middleware to interceptor](https://www.notion.so/Logger-winston-middleware-to-interceptor-24540c46ce5b4d1894ef77618f233565?pvs=21)|**`Logging` `Winston`**|
 |7|[apple login](https://www.notion.so/apple-login-88997ef1090f49daabdc4cde407aa625?pvs=21)|**`OAuth` `Apple Login`**|
 |8|[NestJS 서비스에서 CLOVA Studio API 연동](https://www.notion.so/NestJS-CLOVA-Studio-API-86cfae6c9ca34baab47950ef00787b50?pvs=21)|**`CLOVA Studio API`**|
-|9|[Pipe & Filter 아키텍처와 인공지능 데이터 캐싱](https://www.notion.so/Pipe-Filter-fd5f1bbd49934b978f820e9b4ff8d450?pvs=21)|**`Redis Pub/Sub`** |
+|9|[Pipe & Filter 아키텍처와 인공지능 데이터 캐싱](https://msmspark.notion.site/Pipe-Filter-fd5f1bbd49934b978f820e9b4ff8d450?pvs=4)|**`Redis Pub/Sub`** |
 
 <br>
 
