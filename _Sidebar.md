@@ -80,8 +80,8 @@
 - [11월 30일 (목)](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B데일리-스크럼%5D-Day26)
 
 ### 회고
-- [4주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8)
-- [4주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-4%EC%A3%BC%EC%B0%A8)
+- [4주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%ED%8C%80%ED%9A%8C%EA%B3%A0%5D-4%EC%A3%BC%EC%B0%A8)
+- [4주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%ED%8C%80%ED%9A%8C%EA%B3%A0%5D-4%EC%A3%BC%EC%B0%A8)
 
 </details>
 
@@ -96,7 +96,7 @@
 
 ### 회고
 - [5주차 팀회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%ED%8C%80%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8)
-- [5주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0%5D-%E2%80%90-5%EC%A3%BC%EC%B0%A8)
+- [5주차 개인회고](https://github.com/boostcampwm2023/iOS10-OpenList/wiki/%5B%ED%8C%80%ED%9A%8C%EA%B3%A0%5D-5%EC%A3%BC%EC%B0%A8)
 
 </details>
 
